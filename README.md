@@ -80,13 +80,4 @@ Interface que permite comunicação entre sistemas.
 ### Framework
 Conjunto de ferramentas para desenvolvimento.
 
-## Prompts Reutilizáveis
 
-- Explique este conceito para um iniciante.
-- Crie exercícios sobre este tema.
-- Monte um cronograma de estudos de 30 dias.
-- Mostre erros comuns nesse assunto.
-
-## Conclusão
-
-O NotebookLM demonstrou ser uma ferramenta útil para organizar informações, realizar pesquisas e apoiar a construção de conhecimento durante a transição para a área de Tecnologia da Informação.
